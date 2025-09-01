@@ -1,0 +1,46 @@
+.theme-loader {
+    background: #5f6f31 !important;
+}
+.spinner-bounce.one,
+.spinner-bounce.two,
+.spinner-bounce.three {
+    background: #ffff !important;
+}
+/* Pour la barre supérieure Octo Consulting */
+.bg-octo-vert {
+    background-color: #5f6f31 !important;
+    color: #fff !important;
+}
+.bg-octo-vert a,
+.bg-octo-vert a i {
+    color: #fff !important;
+    transition: color 0.2s;
+}
+.bg-octo-vert a:hover,
+.bg-octo-vert a:focus {
+    color: #c3b730 !important; /* Jaune au survol */
+    text-decoration: underline;
+}
+.bg-octo-vert .fas,
+.bg-octo-vert .fab {
+    margin-right: 6px;
+}
+/* Survol vert pour le menu principal */
+.header__area-menubar-center-menu ul#mobilemenu > li > a:hover,
+.header__area-menubar-center-menu ul#mobilemenu > li > a:focus {
+    color: #5f6f31 !important;
+    transition: color 0.2s;
+}
+/* Survol vert pour les liens du menu principal */
+.header__area-menubar-center-menu ul#mobilemenu > li > a:hover,
+.header__area-menubar-center-menu ul#mobilemenu > li > a:focus {
+    color: #5f6f31 !important;
+    transition: color 0.2s;
+}
+
+/* Survol vert pour les liens des sous-menus */
+.header__area-menubar-center-menu ul#mobilemenu ul.sub-menu li a:hover,
+.header__area-menubar-center-menu ul#mobilemenu ul.sub-menu li a:focus {
+    color: #5f6f31 !important;
+    transition: color 0.2s;
+}
